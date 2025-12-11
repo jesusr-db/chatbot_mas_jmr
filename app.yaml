@@ -1,0 +1,8 @@
+command: ["npm", "run", "start"]
+runtime: nodejs20
+
+env:
+  - name: DATABRICKS_SERVING_ENDPOINT
+    valueFrom: serving-endpoint
+  - name: DATABRICKS_SERVING_ENDPOINT_1
+    valueFrom: serving-endpoint-1
